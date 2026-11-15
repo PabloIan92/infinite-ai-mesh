@@ -156,6 +156,18 @@ Yes! The entire architecture was designed and validated on Oracle Cloud Free Tie
 
 ---
 
+## 🔗 Complementary Ecosystem: Hybrid Mesh Vault
+
+To solve the persistent storage bottleneck of cloud instances running 24/7 AI agents, **Infinite AI Mesh** seamlessly integrates with:
+
+* **[Hybrid Mesh Vault (`PabloIan92/hybrid-mesh-vault`)](https://github.com/PabloIan92/hybrid-mesh-vault)**:
+  * **Zero-Cost Disaggregated Compute & Storage**: Decouples high-RAM cloud processing (15GB–24GB RAM) from high-capacity local edge storage (500GB+ Mini PC / Homelab NAS) over encrypted Tailscale WireGuard Mesh.
+  * **Zero Cloud Disk Bleed**: Intermediate agent artifacts, video outputs, and dataset dumps are buffered in RAM-disk (`/dev/shm`), streamed to edge storage with SHA-256 integrity verification, and automatically purged from the cloud root disk.
+
+Together, **Infinite AI Mesh** (Compute & Failover) and **Hybrid Mesh Vault** (Storage & Cold Archive) form a complete, unkillable, $0/month sovereign AI operating system.
+
+---
+
 ## 📄 License
 
 MIT License. Built with pride by [Pablo Ian](https://github.com/PabloIan92) for the sovereign, open-source AI builder community.
