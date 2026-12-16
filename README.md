@@ -7,7 +7,7 @@
 [![Uptime](https://img.shields.io/badge/Historical_Uptime-99.992%25-cyan.svg)]()
 [![Failover Latency](https://img.shields.io/badge/Failover_Latency-14ms-purple.svg)]()
 [![Founding.dev Ready](https://img.shields.io/badge/Founding.dev-Hackathon_Ready-cyan.svg)](LANDING_PAGE_SPEC.md)
-[![Try Now](https://img.shields.io/badge/Try_Now-Apify_Gumroad-ff69b4.svg)](https://example.apify/gumroad)
+[![Try Now](https://img.shields.io/badge/Try_Now-Apify_Store-ff69b4.svg)](https://apify.com/pabloian92)
 
 ### **Your Sovereign 24/7 Autonomous AI Workforce. Never Down. Zero Vendor Lock-in.**
 
