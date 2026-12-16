@@ -1,6 +1,8 @@
 # 🌌 Infinite AI Mesh: Sovereign 24/7 Multi-Engine Architecture for DevOps and AI Engineers
 ## Automate Code Reviews, Refactoring, and Deployment with Unkillable AI Agents
 
+Infinite AI Mesh is an open-source multi-engine AI architecture and CLI toolkit that routes autonomous agents across four cascading tiers to prevent API outages and token bleed.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Autonomous AI](https://img.shields.io/badge/Agent-Autonomous_24%2F7-emerald.svg)]()
 [![Zero Token Bleed](https://img.shields.io/badge/Zero_Token_Bleed-By_Design-green.svg)]()
@@ -10,8 +12,9 @@
 [![Try Now](https://img.shields.io/badge/Try_Now-Apify_Store-ff69b4.svg)](https://apify.com/pabloian92)
 [![Buy Now](https://img.shields.io/badge/Buy_Now-Gumroad-ff69b4.svg)](https://pablian.gumroad.com/l/dtczmd)
 
-To get started quickly, run the following command:
+Quickstart (copy-paste) or explore the full suite at [Apify Store](https://apify.com/pabloian92):
 ```bash
+git clone https://github.com/PabloIan92/infinite-ai-mesh.git && cd infinite-ai-mesh
 bash templates/setup-swap-and-ollama.sh && pm2 start templates/ecosystem.config.js.example && pm2 save
 ```
 ### **Your Sovereign 24/7 Autonomous AI Workforce. Never Down. Zero Vendor Lock-in.**
@@ -131,37 +134,67 @@ pm2 save
 
 ---
 
-## ❓ Frequently Asked Questions (FAQ)
+## 🔧 Input/Output Schema
 
-<details>
-<summary><strong>Q: How can a local 14B model compete with 70B+ proprietary models?</strong></summary>
-Modern 14B parameter models (such as Qwen 2.5 Coder 14B) match or exceed original GPT-3.5 and early GPT-4 benchmarks specifically on code synthesis, refactoring, and AST manipulation. When coupled with the 4-tier consensus router, 14B handles 80% of routine tasks locally, reserving Tier 2 (120B/550B) strictly for complex architectural decisions.
-</details>
+### Input Schema
+```json
+{
+  "task": "string",
+  "tier_preference": "string",
+  "context_window": "integer"
+}
+```
 
-<details>
-<summary><strong>Q: How is the token cost actually $0.00?</strong></summary>
-Tier 1 leverages existing flat-rate developer subscriptions via persistent local CLI OAuth tokens (Google Antigravity / Claude Code / Codex). Tier 3 runs 100% locally in server RAM via Ollama. Because background loops don't call metering pay-per-token endpoints, you never receive runaway surprise invoices.
-</details>
+### Output Schema
+```json
+{
+  "result": "string",
+  "tier_used": "string",
+  "tokens_consumed": "integer"
+}
+```
 
-<details>
-<summary><strong>Q: What happens if the server loses internet connectivity entirely?</strong></summary>
+### Reproducible Example
+
+**Input:**
+```json
+{
+  "task": "Refactor the Python function for readability",
+  "tier_preference": "auto",
+  "context_window": 4096
+}
+```
+
+**Output:**
+```json
+{
+  "result": "def calculate_total(items):\n    return sum(item['price'] for item in items)",
+  "tier_used": "Tier 3: Local Sovereign Core",
+  "tokens_consumed": 142
+}
+```
+
+---
+
+## FAQ
+
+### How can a local 14B model compete with 70B+ proprietary models?
+Modern 14B parameter models (such as Qwen 2.5 Coder 14B) match or exceed early GPT-4 benchmarks on code synthesis, refactoring, and AST manipulation. Coupled with the 4-tier consensus router, 14B handles 80% of routine tasks locally while reserving Tier 2 (120B/550B) for complex architectural decisions.
+
+### How is the token cost actually $0.00?
+Tier 1 uses existing flat-rate developer subscriptions via persistent local CLI OAuth tokens. Tier 3 runs 100% locally in server RAM via Ollama. Background loops do not call metered pay-per-token endpoints, preventing runaway invoices.
+
+### What happens if the server loses internet connectivity entirely?
 The router's circuit breaker marks Tier 1, Tier 2, and Tier 4 as `OPEN` and routes traffic 100% to Tier 3 (Local Core). Background code generation, formatting, and file maintenance continue uninterrupted offline.
-</details>
 
-<details>
-<summary><strong>Q: Can this run on Oracle Cloud Free Tier or a homelab?</strong></summary>
-Yes! The entire architecture was designed and validated on Oracle Cloud Free Tier (4 OCPU ARM / 16 GB RAM) and standard VPS instances.
-</details>
+### Can this run on Oracle Cloud Free Tier or a homelab?
+Yes. The architecture is validated on Oracle Cloud Free Tier (4 OCPU ARM / 16 GB RAM) and standard VPS or homelab instances.
 
-<details>
-<summary><strong>Q: What are the security implications of using this architecture?</strong></summary>
-The Infinite AI Mesh is designed with security in mind. It uses OAuth tokens, which are stored securely on the local machine. The architecture also includes a circuit breaker, which prevents cascading failures in case of an outage.
-</details>
+### What are the security implications and limitations?
+OAuth tokens stay on the local machine with `chmod 600` permissions and zero hardcoded secrets. Limitations: Tier 2/4 free API tiers enforce provider rate limits (handled automatically via circuit-breaker failover on HTTP 429), and initial setup takes roughly 10 minutes with the provided scripts and PM2 templates.
 
-<details>
-<summary><strong>Q: How do I set up the Hybrid Mesh Vault for storage?</strong></summary>
-The Hybrid Mesh Vault is a complementary storage ecosystem that integrates with the Infinite AI Mesh. You can set it up by following the instructions on the [Hybrid Mesh Vault GitHub repository](https://github.com/PabloIan92/hybrid-mesh-vault).
-</details>
+### How does Infinite AI Mesh integrate with Hybrid Mesh Vault?
+For persistent edge storage without filling cloud disks, pair it with the [Hybrid Mesh Vault GitHub repository](https://github.com/PabloIan92/hybrid-mesh-vault) over SSH/Tailscale.
 
 ---
 
