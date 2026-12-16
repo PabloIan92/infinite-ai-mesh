@@ -1,4 +1,5 @@
-# 🌌 Infinite AI Mesh: Sovereign 24/7 Multi-Engine Architecture
+# 🌌 Infinite AI Mesh: Sovereign 24/7 Multi-Engine Architecture for DevOps and AI Engineers
+## Automate Code Reviews, Refactoring, and Deployment with Unkillable AI Agents
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Autonomous AI](https://img.shields.io/badge/Agent-Autonomous_24%2F7-emerald.svg)]()
@@ -6,11 +7,16 @@
 [![Uptime](https://img.shields.io/badge/Historical_Uptime-99.992%25-cyan.svg)]()
 [![Failover Latency](https://img.shields.io/badge/Failover_Latency-14ms-purple.svg)]()
 [![Founding.dev Ready](https://img.shields.io/badge/Founding.dev-Hackathon_Ready-cyan.svg)](LANDING_PAGE_SPEC.md)
+[![Try Now](https://img.shields.io/badge/Try_Now-Apify_Gumroad-ff69b4.svg)](https://example.apify/gumroad)
 
 ### **Your Sovereign 24/7 Autonomous AI Workforce. Never Down. Zero Vendor Lock-in.**
 
 > *"If OpenAI drops, DeepSeek steps in. If Claude hits a rate limit, Qwen takes the wheel. An unkillable, self-healing multi-engine AI mesh that runs your autonomous agents 24/7 with zero token leak and zero single-point-of-failure."*
 
+To get started quickly, run the following command:
+```bash
+bash templates/setup-swap-and-ollama.sh && pm2 start templates/ecosystem.config.js.example && pm2 save
+```
 [🚀 Live Failover Simulator](demo/index.html) • [📋 Landing Page Specification](LANDING_PAGE_SPEC.md) • [🏛️ Grand Council Architecture](SKILL.md) • [⚡ 1-Click Router Test](#-quick-setup--turnkey-deployment)
 
 ---
