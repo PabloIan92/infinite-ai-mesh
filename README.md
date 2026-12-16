@@ -8,15 +8,16 @@
 [![Failover Latency](https://img.shields.io/badge/Failover_Latency-14ms-purple.svg)]()
 [![Founding.dev Ready](https://img.shields.io/badge/Founding.dev-Hackathon_Ready-cyan.svg)](LANDING_PAGE_SPEC.md)
 [![Try Now](https://img.shields.io/badge/Try_Now-Apify_Store-ff69b4.svg)](https://apify.com/pabloian92)
-
-### **Your Sovereign 24/7 Autonomous AI Workforce. Never Down. Zero Vendor Lock-in.**
-
-> *"If OpenAI drops, DeepSeek steps in. If Claude hits a rate limit, Qwen takes the wheel. An unkillable, self-healing multi-engine AI mesh that runs your autonomous agents 24/7 with zero token leak and zero single-point-of-failure."*
+[![Buy Now](https://img.shields.io/badge/Buy_Now-Gumroad-ff69b4.svg)](https://pablian.gumroad.com/l/dtczmd)
 
 To get started quickly, run the following command:
 ```bash
 bash templates/setup-swap-and-ollama.sh && pm2 start templates/ecosystem.config.js.example && pm2 save
 ```
+### **Your Sovereign 24/7 Autonomous AI Workforce. Never Down. Zero Vendor Lock-in.**
+
+> *"If OpenAI drops, DeepSeek steps in. If Claude hits a rate limit, Qwen takes the wheel. An unkillable, self-healing multi-engine AI mesh that runs your autonomous agents 24/7 with zero token leak and zero single-point-of-failure."*
+
 [🚀 Live Failover Simulator](demo/index.html) • [📋 Landing Page Specification](LANDING_PAGE_SPEC.md) • [🏛️ Grand Council Architecture](SKILL.md) • [⚡ 1-Click Router Test](#-quick-setup--turnkey-deployment)
 
 ---
@@ -152,6 +153,16 @@ The router's circuit breaker marks Tier 1, Tier 2, and Tier 4 as `OPEN` and rout
 Yes! The entire architecture was designed and validated on Oracle Cloud Free Tier (4 OCPU ARM / 16 GB RAM) and standard VPS instances.
 </details>
 
+<details>
+<summary><strong>Q: What are the security implications of using this architecture?</strong></summary>
+The Infinite AI Mesh is designed with security in mind. It uses OAuth tokens, which are stored securely on the local machine. The architecture also includes a circuit breaker, which prevents cascading failures in case of an outage.
+</details>
+
+<details>
+<summary><strong>Q: How do I set up the Hybrid Mesh Vault for storage?</strong></summary>
+The Hybrid Mesh Vault is a complementary storage ecosystem that integrates with the Infinite AI Mesh. You can set it up by following the instructions on the [Hybrid Mesh Vault GitHub repository](https://github.com/PabloIan92/hybrid-mesh-vault).
+</details>
+
 ---
 
 ## 🔒 Security Hardening Guidelines
@@ -164,7 +175,7 @@ Yes! The entire architecture was designed and validated on Oracle Cloud Free Tie
 
 ## 🔗 Complementary Ecosystem: Hybrid Mesh Vault
 
-To solve the persistent storage bottleneck of cloud instances running 24/7 AI agents, **Infinite AI Mesh** seamlessly integrates with:
+To solve the persistent storage bottleneck of cloud instances running 24/7 AI agents, **Infinite AI Mesh** integrates with:
 
 * **[Hybrid Mesh Vault (`PabloIan92/hybrid-mesh-vault`)](https://github.com/PabloIan92/hybrid-mesh-vault)**:
   * **Zero-Cost Disaggregated Compute & Storage**: Decouples high-RAM cloud processing (15GB–24GB RAM) from high-capacity local edge storage (500GB+ Mini PC / Homelab NAS) over encrypted Tailscale WireGuard Mesh.
